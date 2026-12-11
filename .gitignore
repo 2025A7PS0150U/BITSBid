@@ -1,0 +1,11 @@
+# Local runtime data, student accounts and uploaded photos
+/data/
+# Compiled Java classes
+/out/
+*.class
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
